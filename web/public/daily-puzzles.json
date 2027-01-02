@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "code": "MTMsMTUsMjYsZjExOTJjMWEtOWNkMC00MjhjLWExNDYtODA2NjkxOWFmOTY3LDExLDg="
-  },
-  {
     "date": "2026-12-04",
     "code": "MTYsMTMsMzMsMDA0YWJjYmEtM2NiMy00OWUxLTg1M2QtNjdmN2YzMDkwMWU1LDEyLDQ="
   },
@@ -118,5 +114,9 @@
   {
     "date": "2027-01-01",
     "code": "MTQsMTgsNDEsNGVjNjZmZjUtNzYzMy00YTM5LTkyZTItYWE0MzRmNmY4ZWM0LDQsMQ=="
+  },
+  {
+    "date": "2027-01-02",
+    "code": "MTUsMTcsNDksOWJlNzRiNzQtYjdlZi00MjE1LTk3NTctMmQ4Yjc1NmFlZjNhLDksOA=="
   }
 ]
